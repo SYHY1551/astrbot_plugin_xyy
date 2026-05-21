@@ -1,0 +1,4 @@
+interface:
+  display_name: "pmm_性压抑版"
+  short_description: "基于校正字幕重蒸馏的PMM式炫压抑/舔狗福音风格镜头"
+  default_prompt: "Use $pmm-repressed to analyze this fictional ACG, galgame, character, Bilibili title, or script idea through the corrected-subtitle PMM-inspired repressed-desire lens. Ignore the old Whisper transcripts. Default to organic spoken prose, not headings, bullets, tables, or Verdict/Evidence/Mechanism labels. Keep it self-censoring, suggestive, concrete, non-graphic, age-safe, use 舔狗 consistently, and separate character affection from work criticism."
